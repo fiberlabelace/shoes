@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Adidas Prophere",
+    "alias": "adidas-prophere",
+    "price": 350,
+    "description": "The adidas Primeknit upper wraps the foot with a supportive fit that enhances movement.",
+    "shortDescription": "The midsole contains 20% more Boost for an amplified Boost feeling.",
+    "quantity": 995,
+    "image": "/312834_401.png_e9b3fee087af4938903d42f46c614ada_6e25b12e59cb4f839fd6a1a997f5225e.png"
+  },
+  {
+    "id": 2,
+    "name": "Adidas Prophere Black White",
+    "alias": "adidas-prophere-black-white",
+    "price": 450,
+    "description": "The adidas Primeknit upper wraps the foot with a supportive fit that enhances movement.",
+    "shortDescription": "The midsole contains 20% more Boost for an amplified Boost feeling.",
+    "quantity": 990,
+    "image": "/adidas-Prophere-Black-White-B37462-Release-Date-768x450.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Adidas Prophere Customize",
+    "alias": "adidas-prophere-customize",
+    "price": 375,
+    "description": "The adidas Primeknit upper wraps the foot with a supportive fit that enhances movement.",
+    "shortDescription": "The midsole contains 20% more Boost for an amplified Boost feeling.",
+    "quantity": 415,
+    "image": "/DB2706-Adidas-Prophere-Core-Black.png"
+  },
+  {
+    "id": 4,
+    "name": "Adidas Super Star Red",
+    "alias": "adidas-super-star-red",
+    "price": 465,
+    "description": "The adidas Primeknit upper wraps the foot with a supportive fit that enhances movement.",
+    "shortDescription": "The midsole contains 20% more Boost for an amplified Boost feeling.",
+    "quantity": 542,
+    "image": "/download (1).jpg"
+  },
+  {
+    "id": 5,
+    "name": "Adidas Swift Run",
+    "alias": "adidas-swift-run",
+    "price": 550,
+    "description": "The adidas Primeknit upper wraps the foot with a supportive fit that enhances movement.",
+    "shortDescription": "The midsole contains 20% more Boost for an amplified Boost feeling.",
+    "quantity": 674,
+    "image": "/download (2).jpg"
+  },
+  {
+    "id": 6,
+    "name": "Adidas Tenisky Super Star",
+    "alias": "adidas-tenisky-super-star",
+    "price": 250,
+    "description": "The adidas Primeknit upper wraps the foot with a supportive fit that enhances movement.",
+    "shortDescription": "The midsole contains 20% more Boost for an amplified Boost feeling.",
+    "quantity": 456,
+    "image": "/download (3).jpg"
+  },
+  {
+    "id": 7,
+    "name": "Adidas Ultraboost 4",
+    "alias": "adidas-ultraboost-4",
+    "price": 450,
+    "description": "The adidas Primeknit upper wraps the foot with a supportive fit that enhances movement.",
+    "shortDescription": "The midsole contains 20% more Boost for an amplified Boost feeling.",
+    "quantity": 854,
+    "image": "/download (4).jpg"
+  },
+  {
+    "id": 8,
+    "name": "Adidas Yeezy 350",
+    "alias": "adidas-yeezy-350",
+    "price": 750,
+    "description": "The adidas Primeknit upper wraps the foot with a supportive fit that enhances movement.",
+    "shortDescription": "The midsole contains 20% more Boost for an amplified Boost feeling.",
+    "quantity": 524,
+    "image": "/download (5).jpg"
+  },
+  {
+    "id": 9,
+    "name": "Nike Adapt BB",
+    "alias": "nike-adapt-bb",
+    "price": 630,
+    "description": "Nike shoe is the rare high-percentage shooter who's also a coach's dream on D.",
+    "shortDescription": "Paul George is the rare high-percentage shooter",
+    "quantity": 599,
+    "image": "/download (6).jpg"
+  },
+  {
+    "id": 10,
+    "name": "Nike Air Max 97",
+    "alias": "nike-air-max-97",
+    "price": 650,
+    "description": "Nike shoe is the rare high-percentage shooter who's also a coach's dream on D.",
+    "shortDescription": "Paul George is the rare high-percentage shooter",
+    "quantity": 984,
+    "image": "/download (7).jpg"
+  },
+  {
+    "id": 11,
+    "name": "Nike Air Max 97 Blue",
+    "alias": "nike-air-max-97-blue",
+    "price": 450,
+    "description": "Nike shoe is the rare high-percentage shooter who's also a coach's dream on D.",
+    "shortDescription": "Paul George is the rare high-percentage shooter",
+    "quantity": 875,
+    "image": "/download.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Nike Air Max 270 React",
+    "alias": "nike-air-max-270-react",
+    "price": 750,
+    "description": "Nike shoe is the rare high-percentage shooter who's also a coach's dream on D.",
+    "shortDescription": "Paul George is the rare high-percentage shooter",
+    "quantity": 445,
+    "image": "/images.jpg"
+  }
+]
